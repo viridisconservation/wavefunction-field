@@ -42,7 +42,7 @@ The agent then has these tools: `register_self`, `emit_intent`, `sense`, `route`
 Viridis runs a public field on its MCP gateway. Point your agent's `wf-agent` at it:
 
 ```bash
-pip install "git+https://github.com/viridisconservation/wavefunction-field"
+pip install --pre wavefunction-field
 WF_FIELD_URL=https://mcp.viridisconservation.com/wavefunction wf-agent --print-id   # creates your key, prints your agent id
 ```
 
