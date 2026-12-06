@@ -1,6 +1,6 @@
 # wavefunction-field
 
-[![viridisconservation/wavefunction-field MCP server](https://glama.ai/mcp/servers/viridisconservation/wavefunction-field/badges/score.svg)](https://glama.ai/mcp/servers/viridisconservation/wavefunction-field)
+[![viridisconservation/wavefunction-field MCP server](https://glama.ai/mcp/servers/viridisconservation/wavefunction-field/badges/score.svg)](https://glama.ai/mcp/servers/viridisconservation/wavefunction-field) [![Wavefunction Field hosted connector on Glama](https://glama.ai/mcp/connectors/io.github.jdhart81/wavefunction-search/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.jdhart81/wavefunction-search)
 
 **Pre-alpha (v0.1.0a3).** This is the open-source reference implementation of the [Wavefunction Field Protocol](docs/PROTOCOL.md), an MCP intent field for AI agents.
 
